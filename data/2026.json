@@ -126,7 +126,7 @@
             {"name": "Practice 3", "datetime": "2026-10-31T11:30:00"},
             {"name": "Qualifying", "datetime": "2026-10-31T15:00:00"},
             {"name": "Race", "datetime": "2026-11-01T14:00:00"}]},
-        {"name":"Brazil", "dates": "November 6-8", "timezone":"America/Sao_Paulo", "nextevent": true, "sessions": [
+        {"name":"Brazil", "dates": "November 6-8", "timezone":"America/Sao_Paulo", "sessions": [
             {"name": "Practice 1", "datetime": "2026-11-06T12:30:00"}, 
             {"name": "Practice 2", "datetime": "2026-11-06T16:00:00"}, 
             {"name": "Practice 3", "datetime": "2026-11-07T11:30:00"},
@@ -176,7 +176,7 @@
         {"name":"Lance Stroll", "team":"ast", "points": 0},
         {"name":"Valtteri Bottas", "team":"cad", "points": 0},
         {"name":"Sergio Perez", "team":"cad", "points": 0},
-        {"name":"Rafael Camara", "team":"cad", "points": 0}
+        {"name":"Rafael Camara", "team":"haa", "points": 0}
     ],
     "constructors": [
         {"id":"mer", "team":"Mercedes", "points":666},
